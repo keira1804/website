@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Personal homepage showcasing interests and hobbies.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+
+<body>
+ <div id="loader">Loading...</div>
+ <div id="progressBar"></div>
+ <div class="cursor"></div>
+
+    <nav>
+        <ul>           
+            <li><a href="index.html">home Page</a></li>
+            <li><a href="about-me.html">about Page</a></li>
+            <li><a href="gallery.html">Image Page</a></li>
+            <li><a href="contact.html">Contact Page</a></li>
+    
+        </ul>
+        <button id="darkToggle">🌙</button>
+    </nav>
+
+    <main>
+        <div class="container fade-in">
+            <h1>Welcome to the image Page</h1>
+            <p>have a look into my life :)</p>
+
+            <p>Click the link above to return to the Home Page:</p>
+        </div>
+        <div class="row">
+  <div class="column gallery">
+    <img src="images/beer.jpg" class="fade-in" alt="A photo of a beer on a table">
+    <img src="images/cat-stash.jpg"  class="fade-in" alt="me and cat with a mustache filter">
+    <img src="images/duck.jpg"  class="fade-in" alt=" a photo with me and an inflatable duck">
+    <img src="images/flower.jpg" class="fade-in" alt="a picture of pink flowers">
+    <img src="images/frog-hat.jpg" class="fade-in" alt="a photo of me in a frog hat">
+    <img src="images/hot-fred-durst.jpg" class="fade-in"alt="a photo of me dressed up as fred durst">
+    <img src="images/urm-actually.jpg" class="fade-in"alt="a photo of me with glasses">
+    <img src="images/go-piss-girl-x.jpg" class="fade-in"alt="a photo of me posing in a bathroom mirror">
+    <img src="images/me-and-cat.jpg" class="fade-in"alt="a photo of me and my cat">
+    <img src="images/glasses.jpg" class="fade-in"alt="a photo of me with glasses ">
+     <img src="images/sophisticated-painter.jpg" class="fade-in"alt="a photo of me with a paintbrush">
+  </div>
+
+  <div class="column gallery">
+    <img src="images/looking-down.jpg" class="fade-in"alt="a photo of me from below">
+    <img src="images/pigeon.jpg" class="fade-in"alt="a photo of a pigeon">
+    <img src="images/beer-and-table.jpg" class="fade-in"alt="a photo of  a beer bottle on a table">
+    <img src="images/smilyface.jpg" class="fade-in"alt="a photo of a smilyface">
+    <img src="images/steawberry-D.jpg" class="fade-in"alt="a photo of a strawberry daquri">
+    <img src="images/babies.jpg" class="fade-in"alt="a photo of me and amelie with build-a-bears">
+    <img src="images/keira-was-here.jpg" class="fade-in"alt="a photo of a sticky note with writing">
+    <img src="images/holic.jpg" class="fade-in"alt="a photo of me with 2 bottles">
+    <img src="images/swiss-1.jpg" class="fade-in"alt="a photo of the swiss mountians">
+    <img src="images/telescope.jpg" class="fade-in"alt="a photo of me with a kalidascope">
+
+  </div>
+
+  <div class="column gallery">
+    <img src="images/happy-cat.jpg" class="fade-in"alt="a photo of me and my cat looking happy">
+    <img src="images/skateboard.jpg" class="fade-in"alt="a photo of me aqnd my skateboard">
+    <img src="images/durst-gone-wild.jpg" class="fade-in"alt="a photo of me dressed as fred durst">
+    <img src="images/evanesence.jpg" class="fade-in"alt="a photo of me and an evanesence vinal">
+    <img src="images/young-adult.jpg" class="fade-in"alt="a photo of me in a propeller hat">
+    <img src="images/curry.jpg" class="fade-in"alt="a photo of a curry">
+    <img src="images/board.jpg" class="fade-in"alt="a photo of of a snowboard and mountians">
+    <img src="images/swiss-2.jpg" class="fade-in"alt="a photo of the swiss mountians">
+    <img src="images/bottle.jpg" class="fade-in"alt="a photo of a bottle">
+    <img src="images/bn.jpg" class="fade-in"alt="a snowboarding selfie">
+    <img src="images/gold-orb.jpg" class="fade-in"alt="a photo of a reflection in a gold purse">
+     
+  </div>
+
+  <div class="column gallery">
+    <img src="images/2-beer.jpg" class="fade-in"alt="a photo of 2 beers">
+    <img src="images/alcoholic-D.jpg" class="fade-in"alt="a photo of me dressed as fred durst with 2 drinks">
+    <img src="images/s.jpg" class="fade-in"alt="a photo of me with glasses">
+    <img src="images/bull-table.jpg" class="fade-in"alt="a photo of mounmtian scenery enjoyed with a beer">
+    <img src="images/me-and-cat-2.jpg" class="fade-in"alt="a photo of me and my cat">
+    <img src="images/sunset.jpg" class="fade-in"alt="a photo of the sunset sky and mountians">
+    <img src="images/hotties.jpg" class="fade-in"alt="a photo of me and amelie">
+    <img src="images/bloodyM.jpg" class="fade-in"alt="a photo of a bloody mary">
+    <img src="images/but-first-let-me-take-a-selfie.jpg" class="fade-in"alt="a selfie of me">
+    <img src="images/disco.jpg" class="fade-in"alt="a photo of a disco ball">
+  </div>
+
+</div>
+</main>
+
+<footer>
+    Created by Keira, 2025
+</footer>
+
+<script>
+// Debugging: check for images missing the fade-in class
+(function() {
+  const allImgs = document.querySelectorAll('img');
+  const missing = Array.from(allImgs).filter(img => !img.classList.contains('fade-in'));
+  if (missing.length) {
+    console.warn('Images without .fade-in class (src):', missing.map(i => i.getAttribute('src')));
+  }
+
+  // set per-column stagger index using CSS variable --i
+  document.querySelectorAll('.column.gallery').forEach(col => {
+    col.querySelectorAll('img.fade-in').forEach((img, i) => {
+      img.style.setProperty('--i', i);
+      img.dataset.fadeIndex = i; // helpful for debugging in Elements panel
+    });
+  });
+
+  const faders = document.querySelectorAll('.fade-in');
+  console.log('fade-in elements found:', faders.length);
+
+  const appearOptions = {
+    threshold: 0.2
+  };
+
+  const appearOnScroll = new IntersectionObserver(function(entries, observer) {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+
+      entry.target.classList.add('show');
+      observer.unobserve(entry.target);
+    });
+  }, appearOptions);
+
+  faders.forEach(fader => {
+    appearOnScroll.observe(fader);
+  });
+})();
+</script>
+<script>
+// Hide loader when page fully loads
+window.addEventListener('load', function() {
+  const loader = document.getElementById('loader');
+  if (loader) loader.style.display = 'none';
+  // trigger initial progress bar update
+  const evt = new Event('scroll');
+  window.dispatchEvent(evt);
+});
+
+// Update progress bar on scroll
+window.addEventListener('scroll', function() {
+  const pb = document.getElementById('progressBar');
+  if (!pb) return;
+  const st = document.documentElement.scrollTop || document.body.scrollTop;
+  const sh = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+  const pct = sh > 0 ? (st / sh) * 100 : 0;
+  pb.style.width = pct + '%';
+});
+
+// Safe dark mode toggle
+(function(){
+  const darkToggle = document.getElementById('darkToggle');
+  if (darkToggle) {
+    darkToggle.addEventListener('click', function() {
+      document.body.classList.toggle('dark-mode');
+    });
+  }
+})();
+
+// Safe particles init
+(function(){
+  try {
+    if (typeof particlesJS === 'function') {
+      particlesJS('particles-js', {
+        particles: {
+          number: { value: 60 },
+          size: { value: 3 },
+          move: { speed: 2 },
+          line_linked: { enable: true },
+        }
+      });
+    } else {
+      console.warn('particlesJS not available — skipped particles init');
+    }
+  } catch (e) {
+    console.warn('particlesJS init failed', e);
+  }
+})();
+</script>
+
+</body>
+</html>
+

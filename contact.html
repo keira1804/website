@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+
+<body>
+    <div id="loader">Loading...</div>
+    <div id="progressBar"></div>
+    <div class="cursor"></div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">home page</a></li>
+            <li><a href="about-me.html">about page</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button id="darkToggle">🌙</button>
+    </nav>
+
+    <main>
+        <h1>Welcome to the Contact Page</h1>
+
+        <p>Click the link below to return to the Home Page:</p>
+
+        <p id="mainText">
+          you can contact me through this Page
+        </p>
+
+        <p>
+            my email is below.
+        </p>
+
+        <h2 id="contact">Contact Us</h2>
+        <p>
+            <a href="mailto:30514685@cityofglacol.ac.uk">Email Us</a>
+        </p>
+    </main>
+
+    <footer>
+        <p>Contact section</p>
+    </footer>
+<script>
+document.getElementById("darkToggle").addEventListener("click", function() {
+  document.body.classList.toggle("dark-mode");
+});
+</script>
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+
+<div id="particles-js"></div>
+
+<script>
+particlesJS("particles-js", {
+  particles: {
+    number: { value: 60 },
+    size: { value: 3 },
+    move: { speed: 2 },
+    line_linked: { enable: true },
+  }
+});
+</script>
+</body>
+</html>
